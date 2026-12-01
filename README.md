@@ -1,6 +1,6 @@
-# angiogenesis_microscopy_data_analysis
+# Angiogenesis experimental data analysis code  
+## This repository contains all the codes required to analyse the dataset available at the DOI: 10.5281/zenodo.24711447 used in the paper titled "Mechanical signature of angiogenesis: understanding the responses of extracellular matrix to sprouting vascular networks" currently under review with Biophysical Journal  
 
-Dataset for the analysis is available at the DOI: 10.5281/zenodo.24711447
 Programming Language used: Python and MATLAB  
 
 Step1 : All the images are separated from the raw stack and saved in a folder  
