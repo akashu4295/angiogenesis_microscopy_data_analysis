@@ -1,5 +1,5 @@
 # Angiogenesis experimental data analysis code  
-## This repository contains all the codes required to analyse the dataset available at the DOI: 10.5281/zenodo.24711447 used in the paper titled "Mechanical signature of angiogenesis: understanding the responses of extracellular matrix to sprouting vascular networks" currently under review with Biophysical Journal  
+### This repository contains all the codes required to analyse the dataset available at the DOI: 10.5281/zenodo.24711447 used in the paper titled "Mechanical signature of angiogenesis: understanding the responses of extracellular matrix to sprouting vascular networks" currently under review with Biophysical Journal  
 
 Programming Language used: Python and MATLAB  
 
@@ -12,4 +12,4 @@ Step5 : Correlation calculations (use code: test_correlation.m)
 Step6 : Identifying tip locations (use code: )  
 Step7 : Other data to plot the scatter plots of divergence, E_2 and E_1 strains at tip locations (use code: scatter_plot_div_e1_e2.m)  
   
-Step8 : trackpy analysis of individual particles. (use code: )  
+Step8 : Analysis with tracking of individual particles. (use code: individual_particle_tracking.ipynb and noise_floor_calculations.ipynb)  
