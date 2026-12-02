@@ -1,0 +1,128 @@
+[
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Unnikrishnan",
+      "given_name": "Akash",
+      "identifiers": [
+        {
+          "scheme": "orcid",
+          "identifier": "0000-0001-6071-8688"
+        }
+      ]
+    },
+    "affiliations": [
+      {
+        "name": "Institute of Theoretical Physics, Faculty of Physics, University of Warsaw, Warsaw, Poland"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "O'Donohue",
+      "given_name": "Matthew",
+      "identifiers": [
+        {
+          "scheme": "orcid",
+          "identifier": "0000-0002-5634-8239"
+        }
+      ]
+    },
+    "affiliations": [
+      {
+        "name": "Institute of Physical Chemistry, Polish Academy of Sciences, Warsaw, Poland"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Wrzos",
+      "given_name": "Antoni",
+      "identifiers": [
+        {
+          "scheme": "orcid",
+          "identifier": "0000-0003-2879-0721"
+        }
+      ]
+    },
+    "affiliations": [
+      {
+        "name": "Institute of Theoretical Physics, Faculty of Physics, University of Warsaw, Warsaw, Poland"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Rojek",
+      "given_name": "Katarzyna O.",
+      "identifiers": [
+        {
+          "scheme": "orcid",
+          "identifier": "0000-0001-7810-7447"
+        }
+      ]
+    },
+    "affiliations": [
+      {
+        "name": "Institute of Physical Chemistry, Polish Academy of Sciences, Warsaw, Poland"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Guzowski",
+      "given_name": "Jan",
+      "identifiers": [
+        {
+          "scheme": "orcid",
+          "identifier": "0000-0002-8070-3747"
+        }
+      ]
+    },
+    "affiliations": [
+      {
+        "name": "Institute of Physical Chemistry, Polish Academy of Sciences, Warsaw, Poland"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Lisicki",
+      "given_name": "Maciej",
+      "identifiers": [
+        {
+          "scheme": "orcid",
+          "identifier": "0000-0002-6976-0281"
+        }
+      ]
+    },
+    "affiliations": [
+      {
+        "name": "Institute of Theoretical Physics, Faculty of Physics, University of Warsaw, Warsaw, Poland"
+      }
+    ]
+  },
+  {
+    "person_or_org": {
+      "type": "personal",
+      "family_name": "Szymczak",
+      "given_name": "Piotr",
+      "identifiers": [
+        {
+          "scheme": "orcid",
+          "identifier": "0000-0001-8940-7891"
+        }
+      ]
+    },
+    "affiliations": [
+      {
+        "name": "Institute of Theoretical Physics, Faculty of Physics, University of Warsaw, Warsaw, Poland"
+      }
+    ]
+  }
+]
